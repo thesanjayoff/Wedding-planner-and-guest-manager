@@ -1,0 +1,91 @@
+{
+  "app": {
+    "tagline": "Private family wedding planner & guest manager",
+    "offlineReady": "Offline-ready: works without internet",
+    "privacyBanner": "Your family data stays encrypted on your devices. No ads, no tracking, no data sales.",
+    "dpdpNoticeTitle": "Privacy & Data Protection Notice (DPDP Act)",
+    "dpdpNoticeBody": "Your family processes guest names, phone numbers, and wedding records for personal and domestic wedding planning. All data is stored encrypted on your own devices and shared only via links or encrypted sync you explicitly create. If you choose to host a relay or messaging adapter, separate service duties may apply under India's Digital Personal Data Protection (DPDP) Act. This notice is informational and not legal advice."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "households": "Households & Guests",
+    "events": "Events & Schedule",
+    "rsvp": "Invitations & RSVP",
+    "headcounts": "Headcounts & Dining",
+    "budget": "Budget & Vendors",
+    "logistics": "Stay & Transport",
+    "moi": "Moi Ledger",
+    "checkin": "Day-of Check-in",
+    "checklists": "Checklists",
+    "settings": "Privacy & Sync"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "undo": "Undo",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "print": "Print",
+    "language": "Language",
+    "english": "English",
+    "tamil": "தமிழ்",
+    "all": "All",
+    "none": "None",
+    "notes": "Private Notes",
+    "public": "Guest-visible",
+    "private": "Family-private"
+  },
+  "roles": {
+    "couple": "Couple",
+    "parent": "Parent / Elder",
+    "inviter": "Delegated Inviter",
+    "coordinator": "Wedding Coordinator",
+    "moi_volunteer": "Moi Desk Volunteer",
+    "vendor": "Vendor (Own Schedule Only)",
+    "guest_rsvp": "Guest (Own Household RSVP)"
+  },
+  "sides": {
+    "bride": "Bride's Side",
+    "groom": "Groom's Side",
+    "shared": "Shared / Mutual"
+  },
+  "inviteMethod": {
+    "card_in_person": "Card delivered in person",
+    "courier": "Courier / Post",
+    "whatsapp": "WhatsApp invite",
+    "phone_call": "Phone call",
+    "not_yet": "Not yet invited"
+  },
+  "rsvp": {
+    "title": "Wedding Invitation & RSVP",
+    "attending": "Attending",
+    "declined": "Unable to attend",
+    "pending": "Awaiting reply",
+    "tentative": "Tentative",
+    "adults": "Adults",
+    "children": "Children",
+    "seniors": "Seniors",
+    "optOutLine": "Reply STOP or message the family contact if you prefer not to receive wedding updates.",
+    "safetyWarning": "Safety reminder: Do not share family home addresses or home-absence travel dates on public channels."
+  },
+  "diet": {
+    "veg": "Vegetarian",
+    "non_veg": "Non-Vegetarian",
+    "jain": "Jain Vegetarian",
+    "egg": "Eggetarian"
+  },
+  "moi": {
+    "title": "Moi (Gift) Ledger",
+    "deskMode": "Moi Desk Mode",
+    "appendOnlyNote": "Append-only tamper-evident ledger. Corrections create reversing entries with a reason.",
+    "cash": "Cash",
+    "gold": "Gold",
+    "other": "Other Gift",
+    "reconcile": "Session Cash Reconciliation",
+    "reciprocity": "Past Reciprocity History (Private)",
+    "thankYou": "Thank-You Tracker"
+  }
+}
